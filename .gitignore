@@ -1,0 +1,8 @@
+@'
+*.exe
+*.lnk
+*.pdb
+diagnostics.txt
+probe-results.txt
+test-results.txt
+'@ | Set-Content -Encoding utf8 .gitignore
