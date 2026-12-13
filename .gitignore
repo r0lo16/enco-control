@@ -1,8 +1,8 @@
-@'
 *.exe
 *.lnk
 *.pdb
 diagnostics.txt
 probe-results.txt
 test-results.txt
-'@ | Set-Content -Encoding utf8 .gitignore
+enco-control-report*.txt
+original-source.txt
